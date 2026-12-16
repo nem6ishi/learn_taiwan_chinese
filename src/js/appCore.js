@@ -207,6 +207,102 @@
   // ==================== 復習単語帳 管理モジュール ====================
   const DEFAULT_REVIEW_WORDS = [
     {
+      traditional: '人們',
+      zhuyin: 'ㄖㄣˊ ㄇㄣ˙',
+      pinyin: 'rénmen',
+      meaning: '人々',
+      example: '人們常常在這裡散步。 (人々はよくここで散歩しています)',
+      column: {
+        title: '👥 「〜たち」を表す「們 (ㄇㄣ˙)」',
+        content: '• <strong>人們 (ㄖㄣˊ ㄇㄣ˙)</strong> は不特定多数の「人々」を指します。<br>• <strong>大家 (ㄉㄚˋ ㄐㄧㄚ)</strong> は「みなさん・みんな」という呼びかけやグループ全体を指すときによく使われます。'
+      },
+      createdAt: 1797431608000 // 2026/12/16
+    },
+    {
+      traditional: '信',
+      zhuyin: 'ㄒㄧㄣˋ',
+      pinyin: 'xìn',
+      meaning: '手紙',
+      example: '我昨天收到一封朋友寄來的信。 (昨日、友達から送られてきた手紙を1通受け取りました)',
+      column: {
+        title: '✉️ 手紙の量詞は「封 (ㄈㄥ)」',
+        content: '• 手紙を数えるときは量詞 <strong>封 (ㄈㄥ / fēng)</strong> を使って「<strong>一封信</strong>（手紙1通）」と言います。<br>• 切手は <strong>郵票 (ㄧㄡˊ ㄆㄧㄠˋ)</strong>、郵便局は <strong>郵局 (ㄧㄡˊ ㄐㄩˊ)</strong> です。'
+      },
+      createdAt: 1797431607000 // 2026/12/16
+    },
+    {
+      traditional: '板橋',
+      zhuyin: 'ㄅㄢˇ ㄑㄧㄠˊ',
+      pinyin: 'Bǎnqiáo',
+      meaning: '板橋（台湾・新北市の地名）',
+      example: '我們週末去板橋逛街吧！ (週末に板橋へ買い物に行こうよ！)',
+      column: {
+        title: '🚉 新北市の中心「板橋 (Bǎnqiáo)」',
+        content: '• 台北のすぐ隣・新北市の中心エリアで、MRT・台鉄・新幹線（高鐵）が乗り入れる大きな駅があります。<br>• 毎年冬に開催される「新北歡樂耶誕城（クリスマスランド）」でも有名です。'
+      },
+      createdAt: 1797431606000 // 2026/12/16
+    },
+    {
+      traditional: '四合院',
+      zhuyin: 'ㄙˋ ㄏㄜˊ ㄩㄢˋ',
+      pinyin: 'sìhéyuàn',
+      meaning: '四合院（伝統的な中庭付き住宅）',
+      example: '這座古蹟是一棟保存得很好的四合院。 (この史跡はとても保存状態の良い四合院です)',
+      column: {
+        title: '🏮 伝統建築「四合院 (sìhéyuàn)」',
+        content: '• 中庭を囲むように東西南北の4方向に建物を配置した伝統的な住宅様式です。<br>• 台湾では3方向に建物を配置した「<strong>三合院 (ㄙㄢ ㄏㄜˊ ㄩㄢˋ)</strong>」も農村部や古蹟として多く見られます。'
+      },
+      createdAt: 1797431605000 // 2026/12/16
+    },
+    {
+      traditional: '門口',
+      zhuyin: 'ㄇㄣˊ ㄎㄡˇ',
+      pinyin: 'ménkǒu',
+      meaning: 'ドアの前 / 入り口 / 玄関',
+      example: '我在學校門口等你喔！ (学校の正門・入り口で待ってるね！)',
+      column: {
+        title: '🚪 待ち合わせで頻出「門口」',
+        content: '• <strong>門 (ㄇㄣˊ)</strong> が「ドア・門」そのものを指すのに対し、<strong>門口 (ㄇㄣˊ ㄎㄡˇ)</strong> は「ドアの付近・入り口」を指します。<br>• 友達と待ち合わせするとき「<strong>我在門口</strong>（入り口にいるよ）」のように日常でよく使います。'
+      },
+      createdAt: 1797431604000 // 2026/12/16
+    },
+    {
+      traditional: '客廳',
+      zhuyin: 'ㄎㄜˋ ㄊㄧㄥ',
+      pinyin: 'kètīng',
+      meaning: '居間 / リビングルーム',
+      example: '大家都在客廳看電視聊天。 (みんなリビングでテレビを見たりおしゃべりしたりしています)',
+      column: {
+        title: '🛋️ 家の部屋の名前',
+        content: '• <strong>客廳 (ㄎㄜˋ ㄊㄧㄥ)</strong>：居間・リビング<br>• <strong>廚房 (ㄔㄨˊ ㄈㄤˊ)</strong>：キッチン / <strong>浴室 (ㄩˋ ㄕˋ)</strong>：バスルーム / <strong>房間 (ㄈㄤˊ ㄐㄧㄢ)</strong>：部屋・寝室'
+      },
+      createdAt: 1797431603000 // 2026/12/16
+    },
+    {
+      traditional: '住',
+      zhuyin: 'ㄓㄨˋ',
+      pinyin: 'zhù',
+      meaning: '住む / 住んでいる / 泊まる',
+      example: '你現在住在台北哪裡？ (あなたは今、台北のどこに住んでいますか？)',
+      column: {
+        title: '🏠 「住む」も「泊まる」も「住 (ㄓㄨˋ)」',
+        content: '• 「どこそこに住んでいる」は <strong>住在〜 (ㄓㄨˋ ㄗㄞˋ 〜)</strong> で表します。<br>• ホテルに「泊まる」ときも <strong>住飯店 (ㄓㄨˋ ㄈㄢˋ ㄉㄧㄢˋ)</strong> のように同じ <strong>住</strong> を使います。'
+      },
+      createdAt: 1797431602000 // 2026/12/16
+    },
+    {
+      traditional: '吃飯之前',
+      zhuyin: 'ㄔ ㄈㄢˋ ㄓ ㄑㄧㄢˊ',
+      pinyin: 'chīfàn zhīqián',
+      meaning: '食事の前 / ご飯を食べる前',
+      example: '吃飯之前要先洗手喔！ (ご飯を食べる前にはまず手を洗おうね！)',
+      column: {
+        title: '🍚 「〜の前」は「〜之前 / 〜以前」',
+        content: '• 動作や時間の後ろに <strong>之前 (ㄓ ㄑㄧㄢˊ)</strong> を付けると「〜の前（に）」になります。<br>• 反対に「食事の後」は <strong>吃飯之後 (ㄔ ㄈㄢˋ ㄓ ㄏㄡˋ)</strong> と言います。'
+      },
+      createdAt: 1797431601000 // 2026/12/16
+    },
+    {
       traditional: '手機號碼',
       zhuyin: 'ㄕㄡˇ ㄐㄧ ㄏㄠˋ ㄇㄚˇ',
       pinyin: 'shǒujī hàomǎ',
