@@ -207,6 +207,102 @@
   // ==================== 復習単語帳 管理モジュール ====================
   const DEFAULT_REVIEW_WORDS = [
     {
+      traditional: '手機號碼',
+      zhuyin: 'ㄕㄡˇ ㄐㄧ ㄏㄠˋ ㄇㄚˇ',
+      pinyin: 'shǒujī hàomǎ',
+      meaning: '携帯電話番号（電話番号）',
+      example: '請問你的手機號碼是多少？ (すみません、あなたの携帯電話番号は何番ですか？)',
+      column: {
+        title: '📱 台湾での「電話番号」の聞き方',
+        content: '• <strong>手機號碼 (ㄕㄡˇ ㄐㄧ ㄏㄠˋ ㄇㄚˇ)</strong>：携帯電話番号。固定電話を含めた一般的な電話番号は <strong>電話號碼 (ㄉㄧㄢˋ ㄏㄨㄚˋ ㄏㄠˋ ㄇㄚˇ / diànhuà hàomǎ)</strong> と言います。<br>• 台湾では数字の「1」を電話番号で読むとき、聞き間違いを防ぐために <strong>么 (ㄧㄠ / yāo)</strong> と読むこともありますが、日常会話では <strong>一 (ㄧ)</strong> でも通じます。'
+      },
+      createdAt: 1797430808000 // 2026/12/16
+    },
+    {
+      traditional: '脫',
+      zhuyin: 'ㄊㄨㄛ',
+      pinyin: 'tuō',
+      meaning: '脱ぐ（服・靴・靴下などを）',
+      example: '進門的時候請先把鞋子脫掉。 (家に入るときは、まず靴を脱いでください)',
+      column: {
+        title: '🧥 服も靴も「脫」でOK！',
+        content: '• 日本語と同じく、上着・ズボン・靴・靴下など身につけているものを脱ぐときに広く使えます。<br>• 会話では後ろに <strong>掉 (ㄉㄧㄠˋ)</strong> や <strong>下來 (ㄒㄧㄚˋ ㄌㄞˊ)</strong> を付けて「<strong>脫掉 / 脫下來</strong>」と言うのがとても自然です。'
+      },
+      createdAt: 1797430807000 // 2026/12/16
+    },
+    {
+      traditional: '鞋子',
+      zhuyin: 'ㄒㄧㄝˊ ㄗ˙',
+      pinyin: 'xiézi',
+      meaning: '靴（くつ）',
+      example: '這雙鞋子很好看，你在哪裡買的？ (この靴すごく可愛いね、どこで買ったの？)',
+      column: {
+        title: '👟 靴の量詞は「雙 (ㄕㄨㄤ)」',
+        content: '• 左右1足セットの靴を数えるときは量詞 <strong>雙 (ㄕㄨㄤ / shuāng)</strong> を使います（例：<strong>一雙鞋子</strong>＝1足の靴）。<br>• スニーカーは <strong>運動鞋 / 球鞋</strong>、サンダルは <strong>涼鞋</strong>、スリッパは <strong>拖鞋</strong> と言います。'
+      },
+      createdAt: 1797430806000 // 2026/12/16
+    },
+    {
+      traditional: '褲子',
+      zhuyin: 'ㄎㄨˋ ㄗ˙',
+      pinyin: 'kùzi',
+      meaning: 'ズボン / パンツ',
+      example: '這條褲子太長了，可以改短一點嗎？ (このズボンは長すぎます、少し短く直せますか？)',
+      column: {
+        title: '👖 ズボンの量詞は「條 (ㄊㄧㄠˊ)」',
+        content: '• 細長い形状のものに使う量詞 <strong>條 (ㄊㄧㄠˊ / tiáo)</strong> を使って「<strong>一條褲子</strong>」と数えます。<br>• 長ズボンは <strong>長褲</strong>、半ズボン・ショートパンツは <strong>短褲</strong>、ジーンズは <strong>牛仔褲</strong> です。'
+      },
+      createdAt: 1797430805000 // 2026/12/16
+    },
+    {
+      traditional: '緊',
+      zhuyin: 'ㄐㄧㄣˇ',
+      pinyin: 'jǐn',
+      meaning: 'きつい / ぴっちりしている / 締まっている',
+      example: '這件衣服有點緊，有大一點的尺寸嗎？ (この服は少しきついです、もう少し大きいサイズはありますか？)',
+      column: {
+        title: '🛍️ 試着室で使える「有點緊」',
+        content: '• 服や靴のサイズが合わないとき「<strong>有點緊 (少しきつい)</strong>」は買い物で必須のフレーズです！<br>• 反対語の「ゆるい・ぶかぶか」は <strong>鬆 (ㄙㄨㄥ / sōng)</strong> と言います。'
+      },
+      createdAt: 1797430804000 // 2026/12/16
+    },
+    {
+      traditional: '穿',
+      zhuyin: 'ㄔㄨㄢ',
+      pinyin: 'chuān',
+      meaning: '着る / 履く（服・ズボン・靴などを身につける）',
+      example: '今天天氣比較冷，記得多穿一件外套。 (今日は少し寒いので、忘れずに上着をもう1枚着てね)',
+      column: {
+        title: '👕 「着る」も「履く」もすべて「穿」！',
+        content: '• 日本語では「服を着る」「ズボンを履く」「靴を履く」と動詞が変わりますが、台湾華語ではすべて <strong>穿 (ㄔㄨㄢ)</strong> 1つで表せます。<br>• なお、帽子は <strong>戴 (ㄉㄞˋ)</strong>（頭に載せる・メガネや時計などアクセサリー類も <strong>戴</strong>）を使います。'
+      },
+      createdAt: 1797430803000 // 2026/12/16
+    },
+    {
+      traditional: '摺',
+      zhuyin: 'ㄓㄜˊ',
+      pinyin: 'zhé',
+      meaning: '折る / たたむ（紙や服などを）',
+      example: '請把這張紙對摺一下。 (この紙を半分に折ってください)',
+      column: {
+        title: '📄 「折る・たたむ」は「摺 (ㄓㄜˊ / zhé)」',
+        content: '• 紙を折る（<strong>摺紙</strong>）や洗濯物をたたむ（<strong>摺衣服</strong>）ときは <strong>摺 (ㄓㄜˊ / zhé)</strong> を使います。<br>• 「<strong>對摺 (ㄉㄨㄟˋ ㄓㄜˊ)</strong>」で「二つ折りにする（半分に折る）」という意味になります。'
+      },
+      createdAt: 1797430802000 // 2026/12/16
+    },
+    {
+      traditional: '紙',
+      zhuyin: 'ㄓˇ',
+      pinyin: 'zhǐ',
+      meaning: '紙（かみ）',
+      example: '請問你可以給我一張紙嗎？ (すみません、紙を1枚いただけますか？)',
+      column: {
+        title: '📝 紙の量詞は「張 (ㄓㄤ)」',
+        content: '• 薄い平らなものを数える量詞 <strong>張 (ㄓㄤ / zhāng)</strong> を使って「<strong>一張紙</strong>（紙1枚）」と言います。<br>• ティッシュは <strong>衛生紙 (ㄨㄟˋ ㄕㄥ ㄓˇ)</strong> または <strong>面紙 (ㄇㄧㄢˋ ㄓˇ)</strong> と言います。'
+      },
+      createdAt: 1797430801000 // 2026/12/16
+    },
+    {
       traditional: '記得',
       zhuyin: 'ㄐㄧˋ ㄉㄜ˙',
       pinyin: 'jìde',
